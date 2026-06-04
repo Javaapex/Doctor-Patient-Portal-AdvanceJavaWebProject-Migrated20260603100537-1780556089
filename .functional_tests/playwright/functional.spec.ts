@@ -1,0 +1,72 @@
+import { test, expect } from '@playwright/test';
+
+const baseUrl = process.env.BASE_URL || 'http://localhost:59817';
+
+test('UI route /admin/doctor.jsp loads', async ({ page }) => {
+  await page.goto(`${baseUrl}/admin/doctor.jsp`);
+  await expect(page.locator('body')).toBeVisible();
+});
+test('UI route /admin/edit_doctor.jsp loads', async ({ page }) => {
+  await page.goto(`${baseUrl}/admin/edit_doctor.jsp`);
+  await expect(page.locator('body')).toBeVisible();
+});
+test('UI route /admin/index.jsp loads', async ({ page }) => {
+  await page.goto(`${baseUrl}/admin/index.jsp`);
+  await expect(page.locator('body')).toBeVisible();
+});
+test('UI route /admin/patient.jsp loads', async ({ page }) => {
+  await page.goto(`${baseUrl}/admin/patient.jsp`);
+  await expect(page.locator('body')).toBeVisible();
+});
+test('UI route /admin/view_doctor.jsp loads', async ({ page }) => {
+  await page.goto(`${baseUrl}/admin/view_doctor.jsp`);
+  await expect(page.locator('body')).toBeVisible();
+});
+test('UI route /admin_login.jsp loads', async ({ page }) => {
+  await page.goto(`${baseUrl}/admin_login.jsp`);
+  await expect(page.locator('body')).toBeVisible();
+});
+test('UI route /change_password.jsp loads', async ({ page }) => {
+  await page.goto(`${baseUrl}/change_password.jsp`);
+  await expect(page.locator('body')).toBeVisible();
+});
+test('UI route /doctor/comment.jsp loads', async ({ page }) => {
+  await page.goto(`${baseUrl}/doctor/comment.jsp`);
+  await expect(page.locator('body')).toBeVisible();
+});
+test('UI route /doctor/edit_profile.jsp loads', async ({ page }) => {
+  await page.goto(`${baseUrl}/doctor/edit_profile.jsp`);
+  await expect(page.locator('body')).toBeVisible();
+});
+test('UI route /doctor/index.jsp loads', async ({ page }) => {
+  await page.goto(`${baseUrl}/doctor/index.jsp`);
+  await expect(page.locator('body')).toBeVisible();
+});
+test('UI route /doctor/patient.jsp loads', async ({ page }) => {
+  await page.goto(`${baseUrl}/doctor/patient.jsp`);
+  await expect(page.locator('body')).toBeVisible();
+});
+test('UI route /doctor_login.jsp loads', async ({ page }) => {
+  await page.goto(`${baseUrl}/doctor_login.jsp`);
+  await expect(page.locator('body')).toBeVisible();
+});
+test('UI route /index.jsp loads', async ({ page }) => {
+  await page.goto(`${baseUrl}/index.jsp`);
+  await expect(page.locator('body')).toBeVisible();
+});
+test('UI route /signup.jsp loads', async ({ page }) => {
+  await page.goto(`${baseUrl}/signup.jsp`);
+  await expect(page.locator('body')).toBeVisible();
+});
+test('UI route /user_appointment.jsp loads', async ({ page }) => {
+  await page.goto(`${baseUrl}/user_appointment.jsp`);
+  await expect(page.locator('body')).toBeVisible();
+});
+test('UI route /user_login.jsp loads', async ({ page }) => {
+  await page.goto(`${baseUrl}/user_login.jsp`);
+  await expect(page.locator('body')).toBeVisible();
+});
+test('UI route /view_appointment.jsp loads', async ({ page }) => {
+  await page.goto(`${baseUrl}/view_appointment.jsp`);
+  await expect(page.locator('body')).toBeVisible();
+});
